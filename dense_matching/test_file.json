@@ -1,0 +1,13 @@
+[
+    {
+        "test_id" : 0,
+        "category" : "Plane",
+        "model_tag" : "airplane",
+        "coarse_extract_timestep" :45,
+        "coarse_extract_layer_multi" : [1,2,3],
+        "expand" : 1,
+        "source_id" : "1bcbb0267f5f1d53c6c0edf9d2d89150",
+        "labels" : [ "body", "wing1" ,"wing2","tail1", "tail2","tail3", "engine1", "engine2", "wheel"],
+        "gt_labels_con" : [[1,0],[2,1],[3,2], [3,4]]
+    }
+]
